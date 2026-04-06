@@ -1,0 +1,23 @@
+{
+  "numeric_features": [
+    "cibil_score",
+    "income_annum",
+    "loan_amount",
+    "loan_term",
+    "residential_assets_value",
+    "commercial_assets_value",
+    "luxury_assets_value",
+    "bank_asset_value"
+  ],
+  "categorical_features": {
+    "education": [
+      "Graduate",
+      "Not Graduate"
+    ],
+    "self_employed": [
+      "Yes",
+      "No"
+    ]
+  },
+  "target_column": "loan_status"
+}

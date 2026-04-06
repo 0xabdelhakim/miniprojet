@@ -1,0 +1,17 @@
+[project]
+name = "miniprojet"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "joblib>=1.4",
+    "jupyter>=1.0",
+    "matplotlib>=3.8",
+    "notebook>=7.2",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "seaborn>=0.13",
+    "streamlit>=1.44",
+]
