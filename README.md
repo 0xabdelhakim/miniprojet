@@ -153,20 +153,3 @@ The Random Forest is tuned with `GridSearchCV` (5-fold stratified CV) over `n_es
 4. **About tab** — explains the pipeline and model
 
 ---
-
-## Possible Instructor Questions
-
-**Why Random Forest?**
-It consistently outperformed Logistic Regression and Decision Tree on F1 and ROC-AUC in fair comparison under identical train/test conditions.
-
-**What is data leakage?**
-Fitting the preprocessor (imputer, scaler) on the full dataset before splitting would leak test-set statistics into training. Here, all `.fit()` calls happen only on the training split inside the pipeline.
-
-**Why use train/test split?**
-To produce an honest estimate of generalisation performance. Evaluating on training data always overestimates accuracy.
-
-**How does the GUI use the saved model?**
-It loads `model_pipeline.joblib` which contains the complete preprocessing + classifier pipeline. Raw user input is passed directly to `pipeline.predict()` — no manual transformation is duplicated.
-
-**What are the limitations?**
-The synthetic dataset approximates real-world patterns but may not capture all distributional nuances. Real-world deployment would require drift monitoring and periodic retraining.
